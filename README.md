@@ -1,65 +1,73 @@
-<h1 align="center"> Hola 👋🏽, Soy Manuel Palomeque!</h1>
-<h3 align="center">
-    Data Scientist & AI Developer 
-</h3><br/>
+<h1 align="center">Jonathan Manuel Palomeque</h1>
+<h3 align="center">Data Scientist · AI Engineer · GenAI · Agentes LLM · RAG · ML Engineer </h3>
 
-<p align="center">Me gusta aprender cosas nuevas y mantenerme actualizado con las nuevas tecnologías. Esto me llevo a descubrir el mundo IT, sumando una nueva pasión, ser un especialista en <b>Ciencia de datos e Inteligencia Artificial</b>.👨‍💻</p>
-
-
-<h2 align="center">
-</h2><br/>
-
-<img align="right" alt="analista de datos" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/analizar.png" width="200" />
-
-- 🔭 Buscando mi oportunidad para comenzar a desarrollarme en el mundo de la Ciencia de Datos e Inteligencia Artificial.
-- 🌱 Actualmente estoy aprendiendo en la ***"Tecnicatura de Ciencia de Datos e Inteligencia Artificial"***, del Instituto Superior Politécnico Córdoba.  
-- 👯 Estoy buscando colaborar en ***visualización de Datos y proyectos de IA***.
-- 💬 Pregúntame sobre ***Python,SQL, Power BI, Copilot Studio (Ex Power Virtual Agents), Power Automate, Estadísticas, Linux, R, Windows, Redes y Ciberseguridad***.
-- ⚡ Dato curioso: me apasionan los Malwares!
-<br/>
-
-<h2 align="center">
-  Estas son algunas de las tecnologías y herramientas que utilizo:
-</h2>
 <p align="center">
-<img height="50" src="https://1000marcas.net/wp-content/uploads/2022/08/Microsoft-Power-BI-Logo.png">
-<img height="50" src="https://raw.githubusercontent.com/manuelpalomeque/manuelpalomeque/main/Recursos/power-icon-shadow-agents.png">
-<img height="50" src="https://raw.githubusercontent.com/manuelpalomeque/manuelpalomeque/main/Recursos/power%20automate%20color.png">
-<img height="50" src="https://cdn.iconscout.com/icon/free/png-512/tableau-5376637-4489897.png?f=avif&w=256"> &nbsp;&nbsp;
-<img height="50" src="https://img.icons8.com/color/256/microsoft-sql-server.png"> &nbsp;&nbsp;
-<img height="50" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/python.png"> &nbsp;&nbsp;
-<img height="50" src="https://raw.githubusercontent.com/manuelpalomeque/manuelpalomeque/main/Recursos/Rlogo.png"> &nbsp;&nbsp;
-<img height="50" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/postgreSQL.png"> &nbsp;&nbsp;
-<img height="50" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/Virtualbox_.png">
-<img height="50" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/linux.png"> &nbsp;&nbsp;
-<img height="50" src="https://github.com/manuelpalomeque/manuelpalomeque/blob/main/Recursos/windows.png"> &nbsp;&nbsp;
-<img height="50" src="https://github.com/chandan-reddy-k/chandan-reddy-k/blob/master/assets/git.png"> &nbsp;&nbsp;
+  📍 Córdoba, Argentina · 🌎 Abierto a trabajo remoto<br>
+  🎓 Tecnicatura Superior en Ciencia de Datos e IA — ISPC (graduado, jul. 2026)
 </p>
 
-<br/>
-    
- <h2 align="center">
-    Mis estadisticas de GitHub:
-</h2>
-
-<div align="center">
-    
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=manuelpalomeque&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-    
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=manuelpalomeque&" alt="manuelpalomeque" />
-</div>
-<br/>
-
-<h2 align="center">
-Si quieres conocer más de mí, no dudes en contactarme:
-</h2>
-
-<div align="center">
-    
-[![Gmail Badge](https://img.shields.io/badge/-pjonathanmanuel@hotmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:pjonathanmanuel@hotmail.com)](mailto:pjonathanmanuel@hotmail.com)  [![Linkedin Badge](https://img.shields.io/badge/-JonathanPalomeque-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jonathan-palomeque/)](https://www.linkedin.com/in/jonathan-palomeque/) 
-    
-</div>
-<br/>
-<p align="center"> Vistas del perfil :<br/>
-<img align="center" src="https://profile-counter.glitch.me/manuelpalomeque/count.svg" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/jonathan-palomeque/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.kaggle.com/manupalo"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
+  <a href="mailto:pjonathanmanuel@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
+
+
+
+## 👋 Sobre mí
+
+Tengo **3 años de experiencia donde he construido asistentes conversacionales y automatizaciones con IA en entornos reales**, y hoy estoy enfocando mi carrera en **AI Engineering**: agentes con LLMs, pipelines RAG y su puesta en producción.
+
+Vengo del lado del negocio (chatbots corporativos, automatización, KPIs, producto), así que construyo pensando en quién usa la solución y qué impacto tiene.
+
+🔭 **Busco:** posición como **Data Scientist / AI Engineer / ML Engineer**.
+
+
+
+
+## 💼 Experiencia aplicada
+
+- 🤖 **Chatbots en producción (Copilot Studio + Power Automate):** 21.200+ conversaciones para 300+ usuarios; integración de APIs externas que redujo **30%** los tiempos de respuesta; KPIs y dashboards en Power BI.
+- 🏛️ **3 chatbots corporativos para Rentas de la Provincia de Córdoba:** automatización de atención digital e integración con APIs.
+- ⚙️ **Automatizaciones con Python + LLMs:** resúmenes del Boletín Oficial y clipping de noticias. Liberé a un equipo de 6 personas de estas tareas: pasaron de dedicarles hasta una jornada completa a un solo responsable por automatización. Los prompts son editables por el equipo de negocio, sin depender de desarrollo.
+- 🧭 **Liderazgo técnico y de producto:** coordinación de equipos y definición de asistentes virtuales (reglas y GenAI) en Web y Facebook.
+
+
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué resuelve | Stack |
+|---|---|---|
+| 🤖 **[ROMA — Asistente multi-agente para Product Owners](https://github.com/manuelpalomeque/rag-genai-product-owner-assistant)** | Un supervisor enruta consultas a un agente mentor Scrum (RAG sobre la Scrum Guide) y a un agente que opera sobre **Jira Cloud real**: crea issues, consulta sprints y genera reportes. | `LangGraph` `LangChain` `ChromaDB` `HF Embeddings` `Groq/Gemini` |
+| 👩🏻‍🍳 **[Mar2-BOTtana — Asistente multimodal](https://github.com/manuelpalomeque/multimodal-genai-cooking-assistant)** · [🔴 Demo](https://mar2-bottana.streamlit.app/) | Recibe texto o **una foto de tu heladera**, sugiere recetas, busca enlaces y consulta precios en supermercados. | `LangGraph` `Gemini` `Tavily` `Streamlit` |
+| 🛒 **[Canasta básica en Córdoba 2025](https://github.com/manuelpalomeque/Web-Scraper-canasta-basica)** | Scraping de supermercados, limpieza, EDA y modelo de tendencias de precios. | `Scrapy` `Pandas` `Seaborn` |
+
+
+
+
+## 🛠️ Stack
+
+**GenAI & agentes:** ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Datos & ML:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Automatización & BI:** ![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square&logo=powerapps&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat-square)
+
+**En profundización:** AWS (Bedrock, SageMaker), LangSmith, Docker, FastAPI 
+
+
+
+## 📈 GitHub
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=manuelpalomeque&show_icons=true&hide_border=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelpalomeque&layout=compact&hide_border=true" />
+    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=manuelpalomeque&" alt="manuelpalomeque" />
+
+</p>
+
+
+
+## 🤝 Hablemos
+
+Si buscás a alguien que lleve agentes LLM y RAG del prototipo a un caso de uso real, escribime por [LinkedIn](https://www.linkedin.com/in/jonathan-palomeque/).
