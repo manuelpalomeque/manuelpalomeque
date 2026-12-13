@@ -36,11 +36,12 @@ Vengo del lado del negocio (chatbots corporativos, automatización, KPIs, produc
 
 ## 🚀 Proyectos destacados
 
-| Proyecto | Qué resuelve | Stack |
-|---|---|---|
-| 🤖 **[ROMA — Asistente multi-agente para Product Owners](https://github.com/manuelpalomeque/rag-genai-product-owner-assistant)** | Un supervisor enruta consultas a un agente mentor Scrum (RAG sobre la Scrum Guide) y a un agente que opera sobre **Jira Cloud real**: crea issues, consulta sprints y genera reportes. | `LangGraph` `LangChain` `ChromaDB` `HF Embeddings` `Groq/Gemini` |
-| 👩🏻‍🍳 **[Mar2-BOTtana — Asistente multimodal](https://github.com/manuelpalomeque/multimodal-genai-cooking-assistant)** · [🔴 Demo](https://mar2-bottana.streamlit.app/) | Recibe texto o **una foto de tu heladera**, sugiere recetas, busca enlaces y consulta precios en supermercados. | `LangGraph` `Gemini` `Tavily` `Streamlit` |
-| 🛒 **[Canasta básica en Córdoba 2025](https://github.com/manuelpalomeque/Web-Scraper-canasta-basica)** | Scraping de supermercados, limpieza, EDA y modelo de tendencias de precios. | `Scrapy` `Pandas` `Seaborn` |
+| Proyecto | Qué resuelve | Stack | Demo |
+|---|---|---|---|
+| 🤖 **[ROMA — Asistente multi-agente para Product Owners](https://github.com/manuelpalomeque/rag-genai-product-owner-assistant)** | Un supervisor enruta consultas a un agente mentor Scrum (RAG sobre la Scrum Guide) y a un agente que opera sobre **Jira Cloud real**: crea issues, consulta sprints y genera reportes. | `LangGraph` `LangChain` `ChromaDB` `HF Embeddings` `Groq/Gemini` | [ROMA](https://rag-genai-appuct-owner-assistant-gdojdv2tyscmll3js2x2tq.streamlit.app/)|
+| 👩🏻‍🍳 **[Mar2-BOTtana — Asistente multimodal](https://github.com/manuelpalomeque/multimodal-genai-cooking-assistant)** · | Recibe texto o **una foto de tu heladera**, sugiere recetas, busca enlaces y consulta precios en supermercados. | `LangGraph` `Gemini` `Tavily` `Streamlit` | [Mar2-BOTtana](https://mar2-bottana.streamlit.app/)|
+|🌸 **[Iris Classifier — Clasificador de especies de flores con Machine Learning](https://github.com/manuelpalomeque/iris-classifier)** | Desarrollo una solución de Machine Learning que permite clasificar flores de tres especies de Iris a partir de las dimensiones de sus sépalos y pétalos, utilizando un modelo de aprendizaje supervisado y una aplicación interactiva para realizar predicciones. |`Pandas` `NumPy` `Scikit-learn` `Streamlit` `Plotly` `Matplotlib` `Seaborn` `Joblib`  `Pytest` |[Clasificador de Flores de Iris](https://iris-ml-classifier-palomeque.streamlit.app/)|
+| 🛒 **[Canasta básica en Córdoba 2025](https://github.com/manuelpalomeque/Web-Scraper-canasta-basica)** | Scraping de supermercados, limpieza, EDA y modelo de tendencias de precios. | `Scrapy` `Pandas` `Seaborn` ||
 
 
 
